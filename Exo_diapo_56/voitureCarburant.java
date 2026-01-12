@@ -1,4 +1,4 @@
-package TP_0_ICT207_KAMGA_MUKAM_CHARLES_24G2128.Exo_diapo_56;
+package TP_0_ICT207_MBAINADJI_NEHEMI_23U2272.Exo_diapo_56;
 
 public class voitureCarburant extends Voiture{
         private String typeCarburant;

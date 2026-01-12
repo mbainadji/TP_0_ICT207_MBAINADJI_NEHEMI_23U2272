@@ -1,11 +1,11 @@
 # TP 0 - Programmation orientée objet en Java
 
 ## Informations Générales
-- **Auteur** : KAMGA MUKAM CHARLES
-- **Numéro Étudiant** : 24G2128
+- **Auteur** : MBAINADJI
+- **Numéro Étudiant** : 23U2272
 - **Matière** : ICT 207 - Développement Logiciel en Java
 - **Année Universitaire** : 2025-2026
-- **Email** : charles.kamga@facsciences-uy1.cm
+- **Email** : nehemi.mbainadji@facsciences-uy1.cm
 
 ## Description du Projet
 Ce projet contient une série d'exercices de programmation orientée objet en Java, organisés en différents dossiers correspondant aux diapositives du cours. Chaque exercice met en pratique des concepts spécifiques de la POO en Java.
@@ -15,7 +15,7 @@ Ce projet contient une série d'exercices de programmation orientée objet en Ja
 # TP_0 : 
 ## Structure principale du TP : 
 ``` 
-TP_0_ICT207_KAMGA_MUKAM_CHARLES_24G2128
+TP_0_ICT207_MBAINADJI_NEHEMI_23U2272
 ├── Exo_diapo_22_24               #Pakage des POints
 │   ├── Point.java                #constructeur
 │   └── TestPoint.java            #classe de test
@@ -103,7 +103,7 @@ Illustrer le concept d'héritage en Java avec une hiérarchie de classes `Voitur
    ```
 2. Exécuter la classe de test :
    ```bash
-   java TP_0_ICT207_KAMGA_MUKAM_CHARLES_24G2128.Exo_diapo_53.testVoiture
+   java TP_0_ICT207_MBAINADJI_NEHEMI_23U2272.Exo_diapo_53.testVoiture
    ```
 
 ## Exercice 4: Polymorphisme (Diapo 55)
@@ -127,7 +127,7 @@ Démontrer le polymorphisme en Java avec une hiérarchie de classes de véhicule
    ```
 2. Exécuter la classe de test :
    ```bash
-   java TP_0_ICT207_KAMGA_MUKAM_CHARLES_24G2128.Exo_diapo_55.Testpolymorphisme
+   java TP_0_ICT207_MBAINADJI_NEHEMI_23U2272.Exo_diapo_55.Testpolymorphisme
    ```
 
 ## Compilation et Exécution
